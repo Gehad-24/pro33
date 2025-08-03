@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.d-flex .form-control , .btn{
+    border-radius: 10px;
+}
+.modal-backdrop {
+    z-index: -1 !important;
+}
+.carousel-indicators{
+    padding-bottom: 10px;
+}
+.carousel-caption{
+    border-radius: 10px;
+    padding: 50px;
+    background-color: rgba(149, 143, 134, 0.423);
+}
+.social-icons {
+    position: fixed;
+    top: 30%;
+    right: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1050 !important;
+}
+.social-icons i{
+    font-size: 60px;
+
+}
+.gradient-text ,.accordion-button , .thank , .card-titlee , .join , .text-uppercasew{
+    background-image: linear-gradient(to top, #123f54,black);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.card-body{
+    padding: 30px;
+}
+.alert , .alertt , .alerttr {
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+}
+.alertt {
+    padding: 20px;
+}
+.Luxor , .Sinai{
+    word-spacing: 3px;
+    letter-spacing: 1px;
+}
+.img_sec9{
+    background-image: url(../images/pexels-maciej-cisowski-174297128-11117440.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 60vh;
+}
+
+
+.card_sec6::after, .card_sec6::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    transition: 0.9s;
+}
+.card_sec6::after {
+    top: 0;
+    left: 0;
+    background-color:beige;
+}
+.card_sec6::before {
+    bottom: 0;
+    right: 0;
+    background-color: beige;
+}
+.card_sec6:hover::after ,.card_sec6:hover::before {
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+}
+.img_back{
+    background-image: url(../images/pexels-selimdersiniz-2042109.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 50vh;
+}
+.card_sec8{
+    display: flex;
+    justify-content: space-evenly;  
+}
+.container figure {
+    position: relative;
+    text-align: center;
+}
+.figure-img { 
+    filter: brightness(30%) !important;
+}
+.figure:hover{
+    scale: 1.03;
+}
+.overlay-text {
+    position: absolute!important;
+    top: 250px;
+    left: 90px;
+    font-size: 1.2rem;
+    z-index: 11;
+}
+.small-image {
+    position: absolute !important;
+    position: fixed;
+    top: 400px;
+    left: 10%;
+    border-radius: 50%; 
+}
+.podcast-img  , .podcast-img2   {
+    height: 100%;
+    object-fit: cover;
+    max-width: 100%;
+    clip-path: polygon(10% 100%, 100% 100%, 100% 0%, 0% 0%);
+    transition: 0.5s;
+}
+.podcast-body ,.podcast_card-body{
+    padding: 20px;
+}
+.podcast-img2{
+    clip-path: polygon(0% 0%, 100% 0%, 90% 100%, 0% 100%);
+}
+.podcast-img:hover , .podcast-img2:hover {
+    scale: 1.03;
+}
+.hr_card{
+    width: 100px;
+    border: 2px solid;
+}
+.podcast-text{
+    padding-top: 20px;
+}
+.Play-Episode-1:hover{
+    background-color: red ;
+}
+.podcast_card:hover .img-card4 ,.podcast-card:hover .img-card3 {
+    scale: 1.03; 
+}
+.underline {
+    border: 2px solid;
+    width: 50px;
+    position: relative;
+    bottom: 10px;
+    transition: width 0.5s ease-in-out; 
+}
+.custom-card:hover .underline{
+    width: 110px; 
+}
+
+@media (max-width: 768px) {
+    .podcast_card ,.podcast-card{
+        min-height: 550px; 
+    }
+    .row {
+        flex-direction: column-reverse; 
+    }
+   .hr_card ,.underline{
+    margin-left: 110px;
+   }
+    .podcast-img2 ,.podcast-img{
+        height: 220px; 
+        clip-path: none; 
+    }
+    .text-muted{
+        padding-top: 0;
+    }
+    .podcast-body {
+        text-align: center;
+        padding: 5px;
+        position: relative;
+        bottom: 20px;
+    }
+    .podcast-text{
+        padding: 0;
+    }
+    .d-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+}
